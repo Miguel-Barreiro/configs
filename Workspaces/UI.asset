@@ -1,0 +1,152 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-6375317139594308176
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e406c6667bd24f389be0f814c3ff2862, type: 3}
+  m_Name: EWFolder
+  m_EditorClassIdentifier: 
+  _title: 
+  _position: {x: 179.33331, y: 7.1667633, z: 0}
+  _size: {x: 200, y: 150, z: 0}
+  _collapsed: 0
+  _color: Default
+  _assets:
+  - {fileID: 3925064912296539069, guid: 198e35b61ef0bf54d85ddd92bfb70e31, type: 3}
+  - {fileID: 8625213293857882308, guid: 2f02ede8cf680034f8145a82fdde8dda, type: 3}
+  - {fileID: 5125994968121422281, guid: 68138b1120301654190d140f2e8b765d, type: 3}
+  _assetScale: 0
+  _folderType: 0
+  _directories: []
+  _sortByName: 0
+  _sortByType: 1
+  _deepSearch: 0
+  _filter: -1
+  _searchFilter: 
+  _scrollPosition: {x: 0, y: 0}
+  _directoriesFoldout: 1
+--- !u!114 &-6336309074341324289
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e406c6667bd24f389be0f814c3ff2862, type: 3}
+  m_Name: EWFolder(Clone)
+  m_EditorClassIdentifier: 
+  _title: UI / LOGIC
+  _position: {x: -49.14731, y: 12.372536, z: 0}
+  _size: {x: 200, y: 527.3333, z: 0}
+  _collapsed: 0
+  _color: Default
+  _assets:
+  - {fileID: 2347037846443416288, guid: 7f3aa313c46cef242af16ed3b914082c, type: 3}
+  - {fileID: 7206730015032067601, guid: 5e542b7ea92056842a364fd58066d8c6, type: 3}
+  - {fileID: 9103800972079966647, guid: 089059667578a594fab68890a55335c5, type: 3}
+  - {fileID: 1309928917859404484, guid: 3cdf1d8758a7a2046b64da0850c26cae, type: 3}
+  - {fileID: 2581508865663700749, guid: 91fd537911ba8294fb44bb7e02bc72ab, type: 3}
+  - {fileID: 6275852970445465856, guid: 7ebd07f3618894c48afb89d4cf26ed17, type: 3}
+  - {fileID: 3310976069972892612, guid: cf973f4e73446e24b80dcf652ef02162, type: 3}
+  - {fileID: 6942743137561939694, guid: de1641cdc7a5fe44d806c1670a3dc033, type: 3}
+  - {fileID: 6701547192693908428, guid: 15a6de022b845f2459963a9ac3a1546d, type: 3}
+  - {fileID: 3307303517210438876, guid: e596812bf86f44d449441582a47e3865, type: 3}
+  - {fileID: 2214928499946205302, guid: 30ee916e520b419478d268b945a04fbd, type: 3}
+  _assetScale: 0
+  _folderType: 0
+  _directories: []
+  _sortByName: 0
+  _sortByType: 1
+  _deepSearch: 0
+  _filter: -1
+  _searchFilter: 
+  _scrollPosition: {x: 0, y: 0}
+  _directoriesFoldout: 1
+--- !u!114 &-4485721097184642039
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1d0c28417ec4139bfe3ce01e567abd3, type: 3}
+  m_Name: EWAsset
+  m_EditorClassIdentifier: 
+  _title: 
+  _position: {x: 185.74133, y: 186.94165, z: 0}
+  _size: {x: 90, y: 115, z: 0}
+  _collapsed: 0
+  _color: Default
+  _asset: {fileID: 11400000, guid: 63e98331237348c4c9bf297b53941465, type: 2}
+  _styleIndex: 0
+--- !u!114 &-206632509521908376
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1d0c28417ec4139bfe3ce01e567abd3, type: 3}
+  m_Name: EWAsset
+  m_EditorClassIdentifier: 
+  _title: 
+  _position: {x: 462.63098, y: 62.918137, z: 0}
+  _size: {x: 90, y: 115, z: 0}
+  _collapsed: 0
+  _color: Default
+  _asset: {fileID: 2214928499946205302, guid: 30ee916e520b419478d268b945a04fbd, type: 3}
+  _styleIndex: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 750e1ee7e136424297ef390ffa1a2f0b, type: 3}
+  m_Name: UI
+  m_EditorClassIdentifier: 
+  _files:
+  - {fileID: -6336309074341324289}
+  - {fileID: -6375317139594308176}
+  - {fileID: -206632509521908376}
+  - {fileID: -4485721097184642039}
+  - {fileID: 6751614368283752656}
+  _position: {x: 79.333336, y: 80.666664, z: 0}
+  _zoom: {x: 0.9245562, y: 0.9245562, z: 1}
+  _added: 1
+  _opened: 0
+  _order: 1
+--- !u!114 &6751614368283752656
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1d0c28417ec4139bfe3ce01e567abd3, type: 3}
+  m_Name: EWAsset
+  m_EditorClassIdentifier: 
+  _title: 
+  _position: {x: 521.7585, y: 341.97095, z: 0}
+  _size: {x: 90, y: 115, z: 0}
+  _collapsed: 0
+  _color: Default
+  _asset: {fileID: 9103800972079966647, guid: 089059667578a594fab68890a55335c5, type: 3}
+  _styleIndex: 0

@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8271441310065857980
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e406c6667bd24f389be0f814c3ff2862, type: 3}
+  m_Name: EWFolder
+  m_EditorClassIdentifier: 
+  _title: Randomizers
+  _position: {x: 580.72253, y: 218.01146, z: 0}
+  _size: {x: 262.6667, y: 150.00002, z: 0}
+  _collapsed: 0
+  _color: Turquoise
+  _assets:
+  - {fileID: 11400000, guid: 7a30cf1c432c2dc4cac918e04b671f95, type: 2}
+  - {fileID: 11400000, guid: be7bffd5bf482e94fb95ba983b7d653d, type: 2}
+  _assetScale: 0
+  _folderType: 0
+  _directories: []
+  _sortByName: 0
+  _sortByType: 1
+  _deepSearch: 0
+  _filter: -1
+  _searchFilter: 
+  _scrollPosition: {x: 0, y: 0}
+  _directoriesFoldout: 1
+--- !u!114 &-5962256324043700710
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e406c6667bd24f389be0f814c3ff2862, type: 3}
+  m_Name: EWFolder(Clone)
+  m_EditorClassIdentifier: 
+  _title: upgrades
+  _position: {x: 307.7108, y: -173.78485, z: 0}
+  _size: {x: 200, y: 664.6667, z: 0}
+  _collapsed: 0
+  _color: Graphite
+  _assets:
+  - {fileID: 11400000, guid: fb8377115f5b5bb41a872858c4ccbee7, type: 2}
+  _assetScale: 0
+  _folderType: 0
+  _directories: []
+  _sortByName: 0
+  _sortByType: 1
+  _deepSearch: 0
+  _filter: -1
+  _searchFilter: 
+  _scrollPosition: {x: 0, y: 0}
+  _directoriesFoldout: 1
+--- !u!114 &-1826251551241645812
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1d0c28417ec4139bfe3ce01e567abd3, type: 3}
+  m_Name: EWAsset(Clone)
+  m_EditorClassIdentifier: 
+  _title: 
+  _position: {x: 768.5499, y: 75.88231, z: 0}
+  _size: {x: 90, y: 115, z: 0}
+  _collapsed: 0
+  _color: Default
+  _asset: {fileID: 11400000, guid: d27e86a7e4c7c0143b2cd26b952f347e, type: 2}
+  _styleIndex: 0
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 750e1ee7e136424297ef390ffa1a2f0b, type: 3}
+  m_Name: Rewads
+  m_EditorClassIdentifier: 
+  _files:
+  - {fileID: -1826251551241645812}
+  - {fileID: -5962256324043700710}
+  - {fileID: 8198733856481163020}
+  - {fileID: -8271441310065857980}
+  - {fileID: 8298744478407924121}
+  _position: {x: -282, y: 220, z: 0}
+  _zoom: {x: 0.9282848, y: 0.9282848, z: 1}
+  _added: 1
+  _opened: 0
+  _order: 6
+--- !u!114 &8198733856481163020
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e406c6667bd24f389be0f814c3ff2862, type: 3}
+  m_Name: EWFolder
+  m_EditorClassIdentifier: 
+  _title: Packs
+  _position: {x: 735.5655, y: -169.00696, z: 0}
+  _size: {x: 200, y: 186, z: 0}
+  _collapsed: 0
+  _color: Blue
+  _assets:
+  - {fileID: 11400000, guid: a7adace728ec3594ca4d776ba66f9b4a, type: 2}
+  - {fileID: 11400000, guid: 830718807e7e6264e90b0942c9f35128, type: 2}
+  - {fileID: 11400000, guid: cd5a2b29ea23cf24692132e3379aa25c, type: 2}
+  _assetScale: 0
+  _folderType: 0
+  _directories: []
+  _sortByName: 0
+  _sortByType: 1
+  _deepSearch: 0
+  _filter: -1
+  _searchFilter: 
+  _scrollPosition: {x: 0, y: 0}
+  _directoriesFoldout: 1
+--- !u!114 &8298744478407924121
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e406c6667bd24f389be0f814c3ff2862, type: 3}
+  m_Name: EWFolder
+  m_EditorClassIdentifier: 
+  _title: level rewards
+  _position: {x: 520.4992, y: -175.44266, z: 0}
+  _size: {x: 200, y: 150, z: 0}
+  _collapsed: 0
+  _color: Orange
+  _assets:
+  - {fileID: 11400000, guid: b07b2f3e710089e49afe3d27bfae1439, type: 2}
+  - {fileID: 11400000, guid: 61898a0d0c5571849894ee8d58386101, type: 2}
+  _assetScale: 0
+  _folderType: 0
+  _directories: []
+  _sortByName: 0
+  _sortByType: 1
+  _deepSearch: 0
+  _filter: -1
+  _searchFilter: 
+  _scrollPosition: {x: 0, y: 0}
+  _directoriesFoldout: 1
